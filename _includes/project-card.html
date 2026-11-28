@@ -50,7 +50,7 @@
       </div>
       {% if project.publication %}
       <div class="related-paper">
-        <span class="detail-label">Related publication · {{ project.venue }}</span>
+        <span class="detail-label">Related {% if project.manuscript_status %}manuscript{% else %}publication{% endif %} · {{ project.venue }}</span>
         <a href="{{ '/#' | append: project.publication | relative_url }}">{{ project.paper_title }}</a>
       </div>
       {% elsif project.project_publication %}

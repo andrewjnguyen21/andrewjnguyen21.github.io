@@ -1,22 +1,22 @@
 <section class="publications-section" id="publications" aria-labelledby="publications-title">
-  <div class="section-heading"><div><p class="eyebrow">Research outputs</p><h2 id="publications-title">Publications & manuscripts</h2></div><p>Published work by year, followed by manuscripts in progress.</p></div>
-  {% assign publication_years = site.data.work | map: 'publication_year' | compact | uniq | sort | reverse %}
-  {% for year in publication_years %}
-  <section class="publication-group" aria-labelledby="publications-{{ year }}">
-    <h3 class="publication-year" id="publications-{{ year }}">{{ year }}</h3>
+  <div class="section-heading"><div><p class="eyebrow">Research outputs</p><h2 id="publications-title">Publications & manuscripts</h2></div><p>Peer-reviewed publications first, then manuscripts under review or in preparation.</p></div>
+  {% assign published = site.data.work | where_exp: 'project', 'project.publication != nil' | where_exp: 'project', 'project.manuscript_status == nil' | where_exp: 'project', 'project.publication_year != nil' | sort: 'publication_year' | reverse %}
+  {% if published.size > 0 %}
+  <section class="publication-group" aria-labelledby="publications-published">
+    <h3 class="publication-year" id="publications-published">Publications</h3>
     <ul class="publication-list">
-    {% for project in site.data.work %}{% if project.publication_year == year and project.publication %}
+    {% for project in published %}
       {% include publication-entry.html project=project %}
-    {% endif %}{% endfor %}
+    {% endfor %}
     </ul>
   </section>
-  {% endfor %}
-  {% assign pending_publications = site.data.work | where_exp: 'project', 'project.publication != nil' | where_exp: 'project', 'project.publication_year == nil' %}
-  {% if pending_publications.size > 0 %}
-  <section class="publication-group" aria-labelledby="publications-pending">
-    <h3 class="publication-year" id="publications-pending">Preprints, under review & in preparation</h3>
+  {% endif %}
+  {% assign manuscripts = site.data.work | where_exp: 'project', 'project.publication != nil' | where_exp: 'project', 'project.manuscript_status != nil' | sort: 'manuscript_rank' %}
+  {% if manuscripts.size > 0 %}
+  <section class="publication-group" aria-labelledby="publications-manuscripts">
+    <h3 class="publication-year" id="publications-manuscripts">Manuscripts · under review & in preparation</h3>
     <ul class="publication-list">
-    {% for project in pending_publications %}
+    {% for project in manuscripts %}
       {% include publication-entry.html project=project %}
     {% endfor %}
     </ul>
