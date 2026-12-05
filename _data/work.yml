@@ -133,12 +133,12 @@
   contribution: I developed and evaluated the MPC feedback-controller workflow in FLINT, using randomized robot models to test closed-loop trajectory tracking across changing mechanisms.
   tags: [Model predictive control, Feedback control, Robot simulation]
   publication: flint-feedback-paper
-  manuscript_status: In preparation
+  manuscript_status: Under review
   manuscript_rank: 2
   first_author: true
   paper_title: 'ZOOM: Fast and Robust Feedback Control for Uncertain Dynamics'
   authors: '<strong>Andrew Nguyen</strong>, Ryan Tsai, Ram Vasudevan'
-  venue: In preparation
+  venue: Under review
 - id: humanoid-simulation
   hidden: true
   title: Bringing actuator dynamics into simulation
@@ -166,12 +166,12 @@
   contribution: I developed the simulation and control stack for interconnected fixed-wing UAV formations.
   tags: [Simulation, Formation control, Waypoint following]
   publication: uav-formations-paper
-  manuscript_status: In preparation
+  manuscript_status: Under review
   manuscript_rank: 3
   first_author: true
   paper_title: Interconnected Fixed-Wing UAVs for Increased Efficiency and Maneuverability
   authors: '<strong>Andrew Nguyen</strong>, Daniel Bruder'
-  venue: In preparation
+  venue: Under review
 - id: roof-inspection
   group: engineering
   title: Autonomous Tensile Roof Inspection Robot
