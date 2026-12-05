@@ -118,20 +118,20 @@
   paper: https://www.science.org/doi/10.1126/scirobotics.aee1868
   website: https://rai-inst.com/resources/blog/bimanual-robot-for-dynamic-manipulation/
 - id: flint-feedback
-  result: Demonstrated feedback-control rollouts across randomized two-link robot models in simulation.
-  problem: Track optimized motions when robot geometry and dynamics vary between systems.
-  role_summary: MPC feedback control & simulation
+  result: Tested in simulation. Hardware tests are next.
+  problem: Controllers built in simulation often fail on real robots whose properties differ from the model.
+  role_summary: Lead researcher
   group: research
   title: 'ZOOM: Fast & robust feedback control'
-  category: Model predictive control · Simulation
+  category: Robust control · Learning
   lab: ROAHM Lab · University of Michigan
   lab_url: https://www.roahmlab.com/
   period: 2026
   status: Research project
   image: flint-feedback
-  summary: MPC-based feedback control for randomized robot models.
-  contribution: I developed and evaluated the MPC feedback-controller workflow in FLINT, using randomized robot models to test closed-loop trajectory tracking across changing mechanisms.
-  tags: [Model predictive control, Feedback control, Robot simulation]
+  summary: Fast, robust feedback control for robots with uncertain dynamics.
+  contribution: I'm developing ZOOM, a method that trains feedback controllers that stay robust when a robot's dynamics are uncertain.
+  tags: [Robust control, Sim-to-real, Feedback control]
   publication: flint-feedback-paper
   manuscript_status: Under review
   manuscript_rank: 2
