@@ -122,7 +122,7 @@
   problem: Track optimized motions when robot geometry and dynamics vary between systems.
   role_summary: MPC feedback control & simulation
   group: research
-  title: FLINT feedback control
+  title: 'ZOOM: Fast & robust feedback control'
   category: Model predictive control · Simulation
   lab: ROAHM Lab · University of Michigan
   lab_url: https://www.roahmlab.com/
