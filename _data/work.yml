@@ -29,7 +29,7 @@
   video: https://www.youtube.com/watch?v=xeWG5IHMbxI
   website: https://bistable-suction-cup-wall-climbing.github.io/
 - id: grasping
-  result: Hardware demonstrations on seen and unseen objects; released as a first-author arXiv preprint and submitted to ICRA 2027.
+  result: Hardware demonstrations on seen and unseen objects; first-author paper under review.
   problem: Connect object geometry, reactive reaching, and tactile feedback in a modular grasping framework.
   role_summary: Grasping framework & hardware validation
   group: research
@@ -38,7 +38,7 @@
   lab: Biomimetic Robotics Lab · MIT
   lab_url: https://biomimetics.mit.edu/
   period: May–Aug. 2026
-  status: ICRA 2027 submission
+  status: Under review
   image: grasping
   demos:
     - file: grasping
@@ -58,7 +58,7 @@
   paper_title: Steerable and Reactive Grasping Through Modular Design with a Three-Point Interface
   authors: '<strong>Andrew Nguyen</strong>, Yonghyeon Lee<sup>†</sup>, Sangbae Kim<sup>†</sup>'
   author_note: † Co-corresponding authors
-  venue: arXiv preprint · submitted to ICRA 2027
+  venue: Under review
   paper: https://arxiv.org/abs/2609.24896
   video: https://youtu.be/siW-URWmdz4
   website: https://heatmap-three-point-interface-grasping.github.io/
